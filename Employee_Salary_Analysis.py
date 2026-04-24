@@ -25,4 +25,3 @@ print(high_salary)
 
 high_salary.to_csv("high_salary_employees.csv", index=False)
 
-print("\nCSV file saved!")
